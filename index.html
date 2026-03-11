@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Blox Fruit Account Shop</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Blox Fruit Account Store</h1>
+<p>Jual akun Blox Fruit murah & terpercaya</p>
+
+</header>
+
+
+<section class="store">
+
+<div class="card">
+
+<img src="https://i.imgur.com/4YQZ4YB.png">
+
+<h2>LEVEL 2450</h2>
+
+<p>Fruit : Leopard</p>
+
+<p class="price">Rp150.000</p>
+
+<button onclick="buy('Level 2450 - Leopard','150000')">
+Beli Sekarang
+</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://i.imgur.com/4YQZ4YB.png">
+
+<h2>LEVEL 2300</h2>
+
+<p>Fruit : Dough</p>
+
+<p class="price">Rp120.000</p>
+
+<button onclick="buy('Level 2300 - Dough','120000')">
+Beli Sekarang
+</button>
+
+</div>
+
+
+<div class="card">
+
+<img src="https://i.imgur.com/4YQZ4YB.png">
+
+<h2>LEVEL 2000</h2>
+
+<p>Fruit : Dragon</p>
+
+<p class="price">Rp100.000</p>
+
+<button onclick="buy('Level 2000 - Dragon','100000')">
+Beli Sekarang
+</button>
+
+</div>
+
+</section>
+
+
+<div class="popup" id="popup">
+
+<div class="popup-box">
+
+<h2>Konfirmasi Pembelian</h2>
+
+<p id="detail"></p>
+
+<button onclick="checkout()">Checkout</button>
+
+<button onclick="closePopup()">Batal</button>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
